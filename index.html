@@ -1,0 +1,484 @@
+<html class="scroll-smooth" lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>JOB RECEH - Aplikasi Penghasil Uang Terbukti Membayar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="text-gray-900 selection:bg-indigo-600 selection:text-white">
+    <header
+      class="fixed w-full z-50 transition-colors duration-500 backdrop-blur-md bg-white/70 shadow-md"
+      id="header"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <a
+          class="text-2xl sm:text-3xl font-extrabold text-indigo-600 hover:text-indigo-700 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+          href="#hero"
+          aria-label="Beranda JOB RECEH"
+          >JOB RECEH</a
+        >
+        <nav
+          aria-label="Primary Navigation"
+          class="hidden md:flex space-x-10 font-semibold text-gray-700"
+        >
+          <a
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#hero"
+            >Beranda</a
+          >
+          <a
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#daftar-aplikasi"
+            >Daftar Aplikasi</a
+          >
+          <a
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#cara"
+            >Cara Pakai</a
+          >
+          <a
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#tentang"
+            >Tentang</a
+          >
+        </nav>
+        <button
+          aria-expanded="false"
+          aria-label="Toggle menu"
+          class="md:hidden text-gray-700 focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+          id="menu-btn"
+        >
+          <i class="fas fa-bars fa-lg"></i>
+        </button>
+      </div>
+      <nav
+        aria-label="Mobile Navigation"
+        class="hidden md:hidden bg-white shadow-md border-t border-gray-200"
+        id="mobile-menu"
+      >
+        <a
+          class="block px-6 py-4 border-b border-gray-200 font-semibold text-gray-700 hover:bg-indigo-50 transition focus:outline-none focus:bg-indigo-100"
+          href="#hero"
+          >Beranda</a
+        >
+        <a
+          class="block px-6 py-4 border-b border-gray-200 font-semibold text-gray-700 hover:bg-indigo-50 transition focus:outline-none focus:bg-indigo-100"
+          href="#daftar-aplikasi"
+          >Daftar Aplikasi</a
+        >
+        <a
+          class="block px-6 py-4 border-b border-gray-200 font-semibold text-gray-700 hover:bg-indigo-50 transition focus:outline-none focus:bg-indigo-100"
+          href="#cara"
+          >Cara Pakai</a
+        >
+        <a
+          class="block px-6 py-4 font-semibold text-gray-700 hover:bg-indigo-50 transition focus:outline-none focus:bg-indigo-100"
+          href="#tentang"
+          >Tentang</a
+        >
+      </nav>
+    </header>
+    <main class="pt-24">
+      <!-- Hero Section -->
+      <section
+        class="max-w-7xl mx-auto px-6 py-24 flex flex-col-reverse md:flex-row items-center gap-16"
+        id="hero"
+        role="region"
+        aria-label="Informasi aplikasi penghasil uang terbukti membayar"
+      >
+        <div class="md:w-1/2 text-center md:text-left">
+          <h1
+            class="text-4xl sm:text-5xl md:text-6xl font-extrabold gradient-text leading-tight drop-shadow-lg select-text tracking-tight"
+          >
+            Aplikasi Penghasil Uang <br class="hidden sm:block" />
+            Terbukti Membayar
+          </h1>
+          <p
+            class="mt-8 text-gray-700 text-base sm:text-lg md:text-xl max-w-lg mx-auto md:mx-0 leading-relaxed tracking-wide"
+          >
+            Temukan aplikasi penghasil uang yang sudah terbukti membayar jutaan
+            pengguna. Mulai hasilkan uang dari rumah dengan mudah dan aman.
+          </p>
+          <a
+            aria-label="Lihat daftar aplikasi penghasil uang"
+            class="inline-block mt-10 px-12 py-4 bg-indigo-600 text-white rounded-3xl font-semibold text-lg sm:text-xl shadow-xl hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500 transition-transform transform hover:-translate-y-1 active:translate-y-0 ripple"
+            href="#daftar-aplikasi"
+            role="button"
+            tabindex="0"
+            >Lihat Daftar Aplikasi</a
+          >
+        </div>
+        <div
+          class="md:w-1/2 flex justify-center relative group"
+          aria-hidden="true"
+          tabindex="-1"
+        >
+          <img
+            alt="Ilustrasi smartphone menampilkan aplikasi penghasil uang dengan grafik penghasilan dan ikon uang"
+            class="rounded-3xl shadow-2xl w-72 sm:w-80 md:w-full max-w-md transition-transform duration-700 ease-in-out group-hover:scale-105 group-hover:rotate-1"
+            height="400"
+            loading="lazy"
+            src="https://storage.googleapis.com/a1aa/image/186a7d2e-ac91-4dae-e3ec-729ffa11b374.jpg"
+            width="400"
+          />
+          <div
+            class="absolute inset-0 rounded-3xl ring-4 ring-indigo-400 opacity-0 group-hover:opacity-50 transition-opacity pointer-events-none"
+          ></div>
+        </div>
+      </section>
+      <!-- Daftar Aplikasi Section -->
+      <section
+        aria-label="Daftar aplikasi penghasil uang"
+        class="max-w-7xl mx-auto px-6 py-20"
+        id="daftar-aplikasi"
+      >
+        <h2
+          class="text-3xl sm:text-4xl font-extrabold text-indigo-600 text-center mb-16 drop-shadow-md"
+        >
+          Daftar Aplikasi Penghasil Uang Terbukti Membayar
+        </h2>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 sm:gap-12"
+        >
+        <!-- jadi duit -->
+          <article
+            class="bg-white rounded-2xl shadow-lg p-6 sm:p-8 flex flex-col items-center text-center card-glow focus-within:ring-4 focus-within:ring-indigo-400 focus-within:ring-opacity-75 transition-transform duration-300"
+            tabindex="0"
+            role="group"
+            aria-labelledby="app1-title"
+          >
+            <img
+              alt="Logo aplikasi penghasil uang bernama UangMudah dengan ikon dompet dan koin emas"
+              class="mb-6 sm:mb-8 rounded-xl w-32 h-32 sm:w-36 sm:h-36 object-contain drop-shadow-md"
+              height="150"
+              loading="lazy"
+              src="https://scontent.fbdo12-1.fna.fbcdn.net/v/t39.30808-6/470630191_558826293699640_1407553983024710421_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHgwxJLp6U2F2UEYJRgW6muvXSe_iJyF7e9dJ7-InIXtzV4avisIxDbDAGrCkD6QEoSjN1R2QO9r8IwDzJ9XPe2&_nc_ohc=B1n5_F0l7g0Q7kNvwEGQqGX&_nc_oc=AdloSAc1156GHu24pF9ZQWKKC7j4t7LG6PZPbNyw8XYNY5C56sKCIPifZNeYnHUAQIg&_nc_zt=23&_nc_ht=scontent.fbdo12-1.fna&_nc_gid=5P_ooQAGfmbyJ8YaDcKbuA&oh=00_AfWczPRdShzoHasDnmx68woFwvlcZDsFfQTIOMsw2cJoJA&oe=68B1BF63"
+              width="150"
+            />
+            <h3
+              class="font-semibold text-lg sm:text-xl mb-3 sm:mb-5 text-indigo-700 tracking-wide"
+              id="app1-title"
+            >
+              jadi duit
+            </h3>
+            <p
+              class="text-gray-600 mb-6 sm:mb-8 px-2 sm:px-4 leading-relaxed text-sm sm:text-base"
+            >
+              JadiDuit, aplikasi misi sederhana untuk menghasilkan saldo uang
+              digital.
+            </p>
+            <a
+              class="inline-flex items-center px-6 py-3 sm:px-8 sm:py-4 bg-indigo-600 text-white rounded-2xl font-semibold hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500 transition shadow-lg ripple text-sm sm:text-base"
+              href="https://api.gofree.cc/y/16/78APsEdM"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="Unduh UangMudah di Google Play Store"
+            >
+              <i class="fab fa-google-play mr-3 text-xl sm:text-2xl"></i> Google
+              Play
+            </a>
+          </article>
+          <!-- fizzo -->
+          <article
+            class="bg-white rounded-2xl shadow-lg p-6 sm:p-8 flex flex-col items-center text-center card-glow focus-within:ring-4 focus-within:ring-indigo-400 focus-within:ring-opacity-75 transition-transform duration-300"
+            tabindex="0"
+            role="group"
+            aria-labelledby="app2-title"
+          >
+            <img
+              alt="Logo aplikasi penghasil uang bernama CashPro dengan ikon dompet dan tanda centang hijau"
+              class="mb-6 sm:mb-8 rounded-xl w-32 h-32 sm:w-36 sm:h-36 object-contain drop-shadow-md"
+              height="150"
+              loading="lazy"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6y68tK-G4u8OXtN5u2z7puweJgfYZTlALkA&s"
+              width="150"
+            />
+            <h3
+              class="font-semibold text-lg sm:text-xl mb-3 sm:mb-5 text-indigo-700 tracking-wide"
+              id="app2-title"
+            >
+              fizzo
+            </h3>
+            <p
+              class="text-gray-600 mb-6 sm:mb-8 px-2 sm:px-4 leading-relaxed text-sm sm:text-base"
+            >
+              Fizzo, aplikasi baca berita berhadiah saldo uang digital.
+            </p>
+            <a
+              class="inline-flex items-center px-6 py-3 sm:px-8 sm:py-4 bg-indigo-600 text-white rounded-2xl font-semibold hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500 transition shadow-lg ripple text-sm sm:text-base"
+              href="https://api.tmtreader.com/s/Zs8ubFvYo/?share_token=663e4f36-d59d-49a6-ae76-e01901edfb00"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="Unduh CashPro di Google Play Store"
+            >
+              <i class="fab fa-google-play mr-3 text-xl sm:text-2xl"></i> Google
+              Play
+            </a>
+          </article>
+          <!-- Fine Quiz -->
+          <article
+            class="bg-white rounded-2xl shadow-lg p-6 sm:p-8 flex flex-col items-center text-center card-glow focus-within:ring-4 focus-within:ring-indigo-400 focus-within:ring-opacity-75 transition-transform duration-300"
+            tabindex="0"
+            role="group"
+            aria-labelledby="app3-title"
+          >
+            <img
+              alt="Logo aplikasi penghasil uang bernama BonusKu dengan ikon hadiah dan koin emas"
+              class="mb-6 sm:mb-8 rounded-xl w-32 h-32 sm:w-36 sm:h-36 object-contain drop-shadow-md"
+              height="150"
+              loading="lazy"
+              src="https://play-lh.googleusercontent.com/jDSaEwbZjuMiFcaaxQa8zvjkYblLnftK-41Hshmm9YjMTnrgFxzL3qIrIygmJzYovy-j=w240-h480-rw"
+              width="150"
+            />
+            <h3
+              class="font-semibold text-lg sm:text-xl mb-3 sm:mb-5 text-indigo-700 tracking-wide"
+              id="app3-title"
+            >
+              Fine Quiz
+            </h3>
+            <p
+              class="text-gray-600 mb-6 sm:mb-8 px-2 sm:px-4 leading-relaxed text-sm sm:text-base"
+            >
+              Fine Quiz, jawab kuis seru sambil kumpulkan saldo digital.
+            </p>
+            <a
+              class="inline-flex items-center px-6 py-3 sm:px-8 sm:py-4 bg-indigo-600 text-white rounded-2xl font-semibold hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500 transition shadow-lg ripple text-sm sm:text-base"
+              href="https://www.camile.fun/?ref=huhrker"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="Unduh BonusKu di Google Play Store"
+            >
+              <i class="fab fa-google-play mr-3 text-xl sm:text-2xl"></i> Google
+              Play
+            </a>
+          </article>
+          <!-- tiga otak  -->
+          <article
+            class="bg-white rounded-2xl shadow-lg p-6 sm:p-8 flex flex-col items-center text-center card-glow focus-within:ring-4 focus-within:ring-indigo-400 focus-within:ring-opacity-75 transition-transform duration-300"
+            tabindex="0"
+            role="group"
+            aria-labelledby="app3-title"
+          >
+            <img
+              alt="Logo aplikasi penghasil uang bernama BonusKu dengan ikon hadiah dan koin emas"
+              class="mb-6 sm:mb-8 rounded-xl w-32 h-32 sm:w-36 sm:h-36 object-contain drop-shadow-md"
+              height="150"
+              loading="lazy"
+              src="https://play-lh.googleusercontent.com/n7pgC0-cNZI68iXYeIb8hD7ycX4eOJT-H7tQtIMtnfyqApl9SIv8cTBuTqdTx3myYBK2"
+              width="150"
+            />
+            <h3
+              class="font-semibold text-lg sm:text-xl mb-3 sm:mb-5 text-indigo-700 tracking-wide"
+              id="app3-title"
+            >
+              tiga otak 
+            </h3>
+            <p
+              class="text-gray-600 mb-6 sm:mb-8 px-2 sm:px-4 leading-relaxed text-sm sm:text-base"
+            >
+              Tiga Otak, aplikasi edukasi asah otak berhadiah saldo.
+            </p>
+            <a
+              class="inline-flex items-center px-6 py-3 sm:px-8 sm:py-4 bg-indigo-600 text-white rounded-2xl font-semibold hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-500 transition shadow-lg ripple text-sm sm:text-base"
+              href="https://www.camile.mobi/?ref=usk9jyh"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="Unduh BonusKu di Google Play Store"
+            >
+              <i class="fab fa-google-play mr-3 text-xl sm:text-2xl"></i> Google
+              Play
+            </a>
+          </article>
+        </div>
+      </section>
+      <!-- Cara Pakai Section -->
+      <section
+        aria-label="Cara menggunakan aplikasi penghasil uang"
+        class="max-w-7xl mx-auto px-6 py-24 bg-white rounded-3xl shadow-2xl"
+        id="cara"
+      >
+        <h2
+          class="text-3xl sm:text-4xl font-extrabold text-indigo-600 text-center mb-20 drop-shadow-md"
+        >
+          Cara Menggunakan Aplikasi Penghasil Uang
+        </h2>
+        <div class="space-y-20 max-w-5xl mx-auto">
+          <div
+            class="flex flex-col md:flex-row items-center md:space-x-16 bg-indigo-50 rounded-3xl p-8 sm:p-10 shadow-lg hover:shadow-indigo-300 transition-shadow duration-500"
+          >
+            <img
+              alt="Ilustrasi proses mengunduh aplikasi penghasil uang dari Google Play Store"
+              class="rounded-3xl shadow-lg w-40 h-40 sm:w-48 sm:h-48 object-cover mb-6 md:mb-0 transition-transform duration-500 hover:scale-105"
+              height="150"
+              loading="lazy"
+              src="https://storage.googleapis.com/a1aa/image/ee2c4e41-3352-4459-b649-90b8a46acdd8.jpg"
+              width="150"
+            />
+            <div>
+              <h3
+                class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-700 leading-tight"
+              >
+                1. Unduh Aplikasi
+              </h3>
+              <p
+                class="text-gray-700 text-base sm:text-lg leading-relaxed tracking-wide max-w-xl"
+              >
+                Pilih aplikasi dari daftar dan unduh langsung dari Google Play
+                Store.
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col md:flex-row items-center md:space-x-16 bg-indigo-50 rounded-3xl p-8 sm:p-10 shadow-lg hover:shadow-indigo-300 transition-shadow duration-500"
+          >
+            <img
+              alt="Ilustrasi pengguna mendaftar dan login ke aplikasi penghasil uang"
+              class="rounded-3xl shadow-lg w-40 h-40 sm:w-48 sm:h-48 object-cover mb-6 md:mb-0 transition-transform duration-500 hover:scale-105"
+              height="150"
+              loading="lazy"
+              src="https://storage.googleapis.com/a1aa/image/21f68115-a675-4f52-0555-a5c780975dd6.jpg"
+              width="150"
+            />
+            <div>
+              <h3
+                class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-700 leading-tight"
+              >
+                2. Daftar &amp; Login
+              </h3>
+              <p
+                class="text-gray-700 text-base sm:text-lg leading-relaxed tracking-wide max-w-xl"
+              >
+                Buat akun baru atau masuk menggunakan akun yang sudah ada.
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col md:flex-row items-center md:space-x-16 bg-indigo-50 rounded-3xl p-8 sm:p-10 shadow-lg hover:shadow-indigo-300 transition-shadow duration-500"
+          >
+            <img
+              alt="Ilustrasi pengguna menyelesaikan tugas harian di aplikasi penghasil uang"
+              class="rounded-3xl shadow-lg w-40 h-40 sm:w-48 sm:h-48 object-cover mb-6 md:mb-0 transition-transform duration-500 hover:scale-105"
+              height="150"
+              loading="lazy"
+              src="https://storage.googleapis.com/a1aa/image/807af767-d77f-4aac-9ceb-c45591537875.jpg"
+              width="150"
+            />
+            <div>
+              <h3
+                class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-700 leading-tight"
+              >
+                3. Selesaikan Tugas
+              </h3>
+              <p
+                class="text-gray-700 text-base sm:text-lg leading-relaxed tracking-wide max-w-xl"
+              >
+                Kerjakan tugas harian, tonton iklan, atau undang teman untuk
+                mendapatkan poin.
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col md:flex-row items-center md:space-x-16 bg-indigo-50 rounded-3xl p-8 sm:p-10 shadow-lg hover:shadow-indigo-300 transition-shadow duration-500"
+          >
+            <img
+              alt="Ilustrasi pengguna melakukan penarikan uang dari aplikasi penghasil uang ke rekening bank"
+              class="rounded-3xl shadow-lg w-40 h-40 sm:w-48 sm:h-48 object-cover mb-6 md:mb-0 transition-transform duration-500 hover:scale-105"
+              height="150"
+              loading="lazy"
+              src="https://storage.googleapis.com/a1aa/image/d92c55fe-fd34-4d01-04bf-4e6889dbcb55.jpg"
+              width="150"
+            />
+            <div>
+              <h3
+                class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-700 leading-tight"
+              >
+                4. Tarik Uang
+              </h3>
+              <p
+                class="text-gray-700 text-base sm:text-lg leading-relaxed tracking-wide max-w-xl"
+              >
+                Tukarkan poin dengan uang tunai dan tarik ke rekening bank atau
+                e-wallet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Tentang Section -->
+      <section
+        class="max-w-7xl mx-auto px-6 py-24 text-center text-gray-700"
+        id="tentang"
+      >
+        <h2
+          class="text-3xl sm:text-4xl font-extrabold text-indigo-600 mb-12 drop-shadow-md gradient-text"
+        >
+          Tentang JOB RECEH
+        </h2>
+        <p
+          class="max-w-4xl mx-auto text-base sm:text-lg leading-relaxed tracking-wide px-4 sm:px-0"
+        >
+          JOB RECEH adalah website informasi terpercaya yang memberikan
+          rekomendasi aplikasi penghasil uang yang sudah terbukti membayar
+          jutaan pengguna di Indonesia. Kami berkomitmen membantu kamu menemukan
+          aplikasi terbaik untuk mendapatkan penghasilan tambahan dengan mudah
+          dan aman.
+        </p>
+      </section>
+    </main>
+    <footer class="bg-white border-t border-gray-200 py-10 mt-20">
+      <div
+        class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-gray-600 text-sm"
+      >
+        <p class="text-sm md:text-base select-text">
+          © 2024 JOB RECEH. Semua hak cipta dilindungi.
+        </p>
+        <div class="flex space-x-8 mt-6 md:mt-0">
+          <a
+            aria-label="Facebook"
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="https://web.facebook.com/profile.php?id=61579603921744"
+            tabindex="0"
+          >
+            <i class="fab fa-facebook fa-lg"></i>
+          </a>
+          <!-- <a
+            aria-label="Twitter"
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#"
+            tabindex="0"
+          >
+            <i class="fab fa-twitter fa-lg"></i>
+          </a>
+          <a
+            aria-label="Instagram"
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#"
+            tabindex="0"
+          >
+            <i class="fab fa-instagram fa-lg"></i>
+          </a>
+          <a
+            aria-label="YouTube"
+            class="hover:text-indigo-600 transition focus:outline-none focus:ring-4 focus:ring-indigo-400 rounded"
+            href="#"
+            tabindex="0"
+          >
+            <i class="fab fa-youtube fa-lg"></i>
+          </a> -->
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
